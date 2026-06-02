@@ -1,73 +1,81 @@
-markdown
-# Amlgo AI - Document Assistant
+# Amlgo AI – RAG Chatbot with Streaming Responses
 
-Chat with your documents using AI-powered RAG (Retrieval-Augmented Generation).
+## Overview
+
+A Retrieval-Augmented Generation (RAG) chatbot that answers questions from documents such as Privacy Policies, Terms & Conditions, and Legal Contracts. The system uses semantic search, vector embeddings, and an instruction-tuned LLM to provide accurate, context-aware responses.
 
 ## Features
 
-- Upload PDF, TXT, or MD files
-- Ask questions and get streaming answers
-- Real-time responses with source citations
-- Sample document included for testing
-- Model selection (Phi-2, Zephyr, Mistral)
-- Fine-tuning support for custom documents
+* Document upload (PDF, TXT, MD)
+* Semantic search using vector embeddings
+* Real-time streaming responses
+* Source citation display
+* Multiple LLM options (Mistral, Zephyr, Phi-2)
+* Chat reset functionality
+* Local processing
+
+## Tech Stack
+
+* **LLM:** Mistral-7B-Instruct / Zephyr / Phi-2
+* **Embeddings:** BAAI/bge-small-en-v1.5
+* **Vector Database:** ChromaDB
+* **Frameworks:** LangChain, Streamlit, Sentence Transformers
+
+## Project Structure
+
+```text
+├── app.py
+├── document_processor.py
+├── retriever.py
+├── generator.py
+├── rag_pipeline.py
+├── fine_tune.py
+├── data/
+├── chunks/
+├── vectordb/
+├── requirements.txt
+└── README.md
+```
 
 ## Installation
 
 ```bash
 pip install -r requirements.txt
-Run the App
-bash
+```
+
+## Run Application
+
+```bash
 streamlit run app.py
-Then open http://localhost:8501
+```
 
-How to Use
-Select a model from sidebar (Phi-2 recommended for low memory)
+Open: `http://localhost:8501`
 
-Load a document (sample or upload your own)
+## RAG Workflow
 
-Ask questions in the chat box
+```text
+Document → Chunking → Embeddings → ChromaDB
+          ↓
+User Query → Retrieval → Prompt → LLM → Streaming Answer
+```
 
-View answers with source references
+## Example Questions
 
-Project Structure
-text
-├── app.py                    # Main application
-├── fine_tune.py             # Fine-tuning script
-├── document_processor.py    # Document loading & chunking
-├── retriever.py             # Vector search
-├── generator.py             # LLM response generation
-├── rag_pipeline.py          # RAG orchestration
-├── requirements.txt         # Dependencies
-├── data/                    # Uploaded documents
-├── vectordb/                # Vector database
-└── finetuned_model/         # Fine-tuned model (optional)
-Requirements
-Python 3.8+
+* What information is collected from users?
+* How is user data stored?
+* What are the main terms and conditions?
+* How are disputes resolved?
 
-4GB RAM minimum (8GB recommended)
+## Limitations
 
-GPU optional (CPU works but slower)
+* Retrieval quality depends on chunking strategy.
+* Small models may occasionally miss context.
+* Large documents increase indexing time.
 
-Example Questions
-What are the main terms?
+## Demo
 
-Summarize the key points
+Add screenshots and demo video link here.
 
-What is the privacy policy?
+## License
 
-How are disputes resolved?
-
-Fine-Tuning (Optional)
-To fine-tune the model on your document:
-
-bash
-python fine_tune.py
-Then enable "Use Fine-tuned Model" in the sidebar.
-
-Notes
-Documents are processed locally
-
-No data sent to external servers
-
-Supports TXT, PDF, and MD files
+Developed as part of the Amlgo Labs Junior AI Engineer Assessment.
