@@ -1,0 +1,12 @@
+--- CHUNK 0 from sample_document.txt ---
+[Source: sample_document.txt]
+AMLGO LABS - TERMS AND CONDITIONS 1. ACCEPTANCE OF TERMS By accessing and using Amlgo Labs services, you agree to be bound by these Terms and Conditions. 2. USER RESPONSIBILITIES Users must provide accurate information during registration and maintain account confidentiality. 3
+
+--- CHUNK 1 from sample_document.txt ---
+[Source: sample_document.txt]
+. 3. PRIVACY POLICY Amlgo Labs collects personal information including name, email, and usage data. We do not sell your personal information. 4. DATA PROTECTION All user data is encrypted using industry-standard protocols to prevent unauthorized access. 5
+
+--- CHUNK 2 from sample_document.txt ---
+[Source: sample_document.txt]
+. 5. DISPUTE RESOLUTION Any disputes shall be resolved through binding arbitration rather than in court. 6. TERMINATION We reserve the right to terminate access for violation of these terms.
+
